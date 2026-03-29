@@ -4,3 +4,20 @@ What social standards would emerge if each conflict would happen?
 		- "May Sloth leave you in the morning" instead of "good night"
 		- "Temperance help me" when trying to stay calm
 		- "Diligence be with you" instead of "good luck"
+
+The "untouchable" class are those afflicted with Mevol, which the Fungal Lich spreads
+- Patient 0 was the Fungal Lich
+	- Destroyed the Aperture laboratory in which it was created
+		- Aperture, controlled by Armilus, is using the outbreak to grow a zombie army. They are working on a way to control the afflicted and the dead via the virus, and are close to a solution.
+	- Those afflicted grow mushrooms on their skin in the late stages, but starts with coughing fits so strong the afflicted cough up blood
+		- Mainly spreads through gas clouds created by decomposing corpses with Mevol
+			- Those afflicted are outcast so their corpse cannot spread the disease
+			- Often they die alone
+		- In some cases, can spread through water. Depending on concentration, the water can turn a sickly brown when containing the disease
+			- Poorer people often use public wells
+			- Rich people can use their own private wells
+	- Simply being in the presence of the Fungal Lich can give you the disease
+	- Can be cured by a cast of Lesser Restoration, if the creature is still alive
+		- The Fungal Lich has a special phylactery that has the soul of a high-level Aasimar cleric. Freeing the soul by killing the lich can help end the Mevol plague. 
+	- The Fungal Lich is a reanimated wizard that created the Mevol plague centuries ago, but was unsuccessful in using Mevol to raise the dead under their control. Only older history books mention the plague, as it devastated a few cities (DC 20 History check to remember the plague)
+- https://www.reddit.com/r/bettermonsters/comments/1dh1v9j/plague_monsters/ find hierarchy of monsters from this later

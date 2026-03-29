@@ -1,3 +1,5 @@
+Ideas
+- Strahd had a group of wizards or something work on harvesting the sun from the sky for energy. Now it's solarpunk :p
 # Second Run
 Current stage of Strahd: 1: Active interference [https://www.reddit.com/r/CurseofStrahd/comments/8ts5bg/my_notes_on_running_strahd_like_an_unholy_terror/](https://www.reddit.com/r/CurseofStrahd/comments/8ts5bg/my_notes_on_running_strahd_like_an_unholy_terror/) 
 

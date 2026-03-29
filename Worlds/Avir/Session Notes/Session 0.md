@@ -15,6 +15,8 @@ Narrative Wishlist
 - Me
 	- A wizard tower as a dungeon that rotates occasionally. 
 	- A gladiator arena (both magical and not)
+	- A coven of vampires that run a city
+	- Anti-establishment themes
 - Licet
 	- 
 - Shawnee

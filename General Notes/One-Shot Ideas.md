@@ -49,3 +49,7 @@ Extra ideas:
 	- Take inspiration from Haunted Mask and Say Cheese And Die!
 		- Haunted Mask - unable to take mask off that gives certain benefits but is also cursed
 		- Say Cheese And Die! - camera that turns scene picture was taken into a grisly scene
+- Vampire ideas
+	- A vampire has taken control of some weeping angels to help feed him/herself. They use the angels to kidnap and kill local populations of people to avoid terrorizing the population on their own, and in turn the angels feed off the death of the victim. 
+	- A vampire has kidnapped a local and they need help recovering them
+	- Murder mystery, this time a vampire is responsible. The mayor is the vampire? Local prior/monk monastery taken over by vampire coven/worshipping vampires?

@@ -8,35 +8,21 @@
         "type": "tabs",
         "children": [
           {
-            "id": "b65178594d4b6ddc",
+            "id": "253f9e29f5cfc769",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Campaigns/The Despairing God/The Despairing God.md",
+                "file": "Worlds/Avir.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "The Despairing God"
+              "title": "Avir"
             }
           },
           {
-            "id": "362ee26878cca86d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "NPCS/Villains/Armilus.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Armilus"
-            }
-          },
-          {
-            "id": "c1dfebaf98f60968",
+            "id": "574a63ab8b6edf19",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -50,7 +36,7 @@
             }
           },
           {
-            "id": "d24ccff764cebd22",
+            "id": "3fb0462ba3ebfe39",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -64,21 +50,35 @@
             }
           },
           {
-            "id": "854bf6a2af9682d3",
+            "id": "05779871cfad2768",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Nations/Zelos.md",
+                "file": "General Notes/One-Shot Ideas.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Zelos"
+              "title": "One-Shot Ideas"
+            }
+          },
+          {
+            "id": "bcd0f395f17a70c4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "One-shots/The Vampire's nest.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "The Vampire's nest"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -222,6 +222,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "bases:Create new base": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -231,39 +232,39 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c1dfebaf98f60968",
+  "active": "bcd0f395f17a70c4",
   "lastOpenFiles": [
-    "Campaigns/The Despairing God/The Despairing God.md",
-    "Worlds/Avir/Session Notes/Session 0.md",
+    "General Notes/One-Shot Ideas.md",
+    "One-shots/The Vampire's nest.md",
+    "One-shots/DOOM.md",
     "Cities/Veylen.md",
+    "Worlds/Avir/Social standards and structure.md",
+    "Worlds/Avir/Session Notes/Session 0.md",
+    "NPCS/Randomly Generated.md",
+    "One-shots/Bagman.md",
+    "One-shots/Abandoned Spaceship.md",
+    "One-shots/Dragon One-shot.md",
+    "One-shots/Weeping Angels.md",
+    "One-shots/Weeping Angels Reimagined.md",
+    "One-shots/Russian Sleep Experiment.md",
+    "General Notes/One-shot tips.md",
+    "General Notes/Useful Resources.md",
+    "General Notes/Creating Worlds.md",
     "Worlds/Avir/Session Notes/Session 1.md",
+    "Imgs/Maps",
+    "Cities/Cynlow.md",
+    "Cities/Duraytre.md",
+    "Worlds/Avir/Gods and other powers.md",
+    "Organizations/Aperture.md",
+    "Worlds/Avir.md",
+    "Campaigns/Curse of Strahd.md",
     "Nations/Zelos.md",
     "NPCS/Villains/Armilus.md",
-    "NPCS/Nulok.md",
-    "Worlds/Avir/Session Notes.md",
-    "Worlds/Avir/Social standards and structure.md",
-    "Worlds/Avir/Plants and animals.md",
-    "Worlds/Avir/Gods and other powers.md",
-    "Worlds/Avir/Session Notes",
-    "Worlds/Avir/Culture.md",
     "Worlds/Avir/Astrology, stars, and planets.md",
-    "Worlds/Avir",
-    "Worlds/Avir.md",
-    "NPCS/Randomly Generated.md",
-    "Worlds/Qhith.md",
-    "Worlds/Qhith/Gods and other powers.md",
-    "One-shots/False Hydra.md",
+    "Worlds/Avir/Session Notes",
     "Campaigns/The Despairing God",
-    "One-shots/Russian Sleep Experiment.md",
-    "One-shots/Abandoned Spaceship.md",
-    "Cities/Duraytre.md",
-    "Campaigns/Tron Campaign/World Info.md",
     "Campaigns/Tron Campaign",
-    "One-shots/Beginner-friendly one-shot.md",
-    "One-shots/Wendigo.md",
-    "Worlds/Qhith/Culture.md",
-    "Worlds/Qhith/Social standards and structure.md",
-    "Worlds/Qhith",
+    "Worlds/Avir",
     "PCs/Character Sheets/Vance.pdf",
     "Imgs/Picere.png",
     "PCs/Character Sheets",

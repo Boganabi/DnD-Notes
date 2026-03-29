@@ -1,16 +1,16 @@
 Neutral
 - Fulrith Vara
 - Simborin Lolana
-- Terstar Sarkas
+- Terstar Sarkas (used)
 
 Male
 - Geosir Penyor
-- Orimir Balran
+- Orimir Balran (used)
 - Wynalor Holaran
-- Xandus Elphine
-- Lamryll Adna
+- Xandus Elphine (used)
+- Lamryll Adna (used)
 
 Female
-- Crisdil Anyarus
+- Crisdil Anyarus (used)
 - Reyfin Valdi
 - Avehorn Gendi
