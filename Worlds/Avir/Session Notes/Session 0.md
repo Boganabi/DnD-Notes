@@ -59,7 +59,7 @@ World information:
 		- Left commune because of this
 	- Shunned from other Druids because of participation in Circle of Fungi
 	- Had a vision
-		- Saw a sword in a kingdom far away
+		- Saw a sword in a kingdom far away [[The Sword]]
 	- Comes from "The Valley"
 		- Outsiders call it "Hidden Valley"
 		- Since Firbolg, they are very secretive and don't leave often
@@ -71,12 +71,13 @@ World information:
 	- Fairy Sorcerer (Lunar, Rune Carver)
 	- Carries pebbles to cast spells
 	- Wants to live in the material plane, and not be a fairy anymore
-		- Thinks the sword (that Hallows gets a vision about) can make her human
+		- Thinks [[The Sword]] (that Hallows gets a vision about) can make her human
 	- Comes from Chia
 	- Selphie
 		- Cleric of Selune
 		- Illara helped her escape from Feywild
 		- Taught Illara how to carve runes (lost language)
+		- Illara has crush on Selphie but wants to become human first
 - Narrative Wishlist
 	- Masquerade
 	- Murder mystery
@@ -85,4 +86,6 @@ World information:
 	- Fascist police fights
 
 - Why are we together?
-	- Seeking the Sword
+	- Seeking [[The Sword]]
+
+I want the final battle to be like Pacific Rim
