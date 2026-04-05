@@ -1,99 +1,14 @@
 {
   "main": {
-    "id": "a85f247e3b3dde67",
+    "id": "eb670ccfcdb3f249",
     "type": "split",
     "children": [
       {
-        "id": "3a0247df5a9cf5ba",
+        "id": "98c4bda01d44a77e",
         "type": "tabs",
         "children": [
           {
-<<<<<<< Updated upstream
-            "id": "253f9e29f5cfc769",
-=======
-            "id": "362ee26878cca86d",
->>>>>>> Stashed changes
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-<<<<<<< Updated upstream
-                "file": "Worlds/Avir.md",
-=======
-                "file": "Worlds/Avir/Social standards and structure.md",
->>>>>>> Stashed changes
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-<<<<<<< Updated upstream
-              "title": "Avir"
-            }
-          },
-          {
-            "id": "574a63ab8b6edf19",
-=======
-              "title": "Social standards and structure"
-            }
-          },
-          {
-            "id": "c1dfebaf98f60968",
->>>>>>> Stashed changes
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Worlds/Avir/Session Notes/Session 0.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Session 0"
-            }
-          },
-          {
-<<<<<<< Updated upstream
-            "id": "3fb0462ba3ebfe39",
-=======
-            "id": "6c59bddbaef9e6c9",
->>>>>>> Stashed changes
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "NPCS/Villains/Armilus.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Armilus"
-            }
-          },
-          {
-<<<<<<< Updated upstream
-            "id": "05779871cfad2768",
-=======
-            "id": "d92fa2d539bb2117",
->>>>>>> Stashed changes
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-<<<<<<< Updated upstream
-                "file": "General Notes/One-Shot Ideas.md",
-=======
-                "file": "NPCS/Villains/Armilus.md",
->>>>>>> Stashed changes
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-<<<<<<< Updated upstream
-              "title": "One-Shot Ideas"
-            }
-          },
-          {
-            "id": "bcd0f395f17a70c4",
+            "id": "3ed8e46d998f4988",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -106,29 +21,21 @@
               "title": "The Vampire's nest"
             }
           }
-        ],
-        "currentTab": 4
-=======
-              "title": "Armilus"
-            }
-          }
-        ],
-        "currentTab": 1
->>>>>>> Stashed changes
+        ]
       }
     ],
     "direction": "vertical"
   },
   "left": {
-    "id": "96f30940dc8dfa67",
+    "id": "e528108742bcef6a",
     "type": "split",
     "children": [
       {
-        "id": "a8dd352396d5ae91",
+        "id": "509f7c08dbd93822",
         "type": "tabs",
         "children": [
           {
-            "id": "dfc2692ce1837e40",
+            "id": "3bca78930385c0c3",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -141,7 +48,7 @@
             }
           },
           {
-            "id": "6ecbf2efb446dbde",
+            "id": "f486c26a6ce0e71b",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -158,7 +65,7 @@
             }
           },
           {
-            "id": "8799d102bb3685d5",
+            "id": "fdb83defb47d4e72",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -174,20 +81,20 @@
     "width": 300
   },
   "right": {
-    "id": "5c31daa139431743",
+    "id": "1f1f215e9889469a",
     "type": "split",
     "children": [
       {
-        "id": "0127f78ab80206b6",
+        "id": "50fca426705557ca",
         "type": "tabs",
         "children": [
           {
-            "id": "c09b8347b3464248",
+            "id": "8ff3634b46bd0f5f",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Campaigns/Feywild campaign.md",
+                "file": "One-shots/The Vampire's nest.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -197,50 +104,55 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Feywild campaign"
+              "title": "Backlinks for The Vampire's nest"
             }
           },
           {
-            "id": "1f151af80d2f5728",
+            "id": "d17c78d5b1e49a92",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Campaigns/Feywild campaign.md",
+                "file": "One-shots/The Vampire's nest.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Feywild campaign"
+              "title": "Outgoing links from The Vampire's nest"
             }
           },
           {
-            "id": "a038292f23596f25",
+            "id": "b4ea0d8df41f1532",
             "type": "leaf",
             "state": {
               "type": "tag",
               "state": {
                 "sortOrder": "frequency",
-                "useHierarchy": true
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-tags",
               "title": "Tags"
             }
           },
           {
-            "id": "465281773ab244c5",
+            "id": "3e7ddffc8beb4534",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "Campaigns/Feywild campaign.md"
+                "file": "One-shots/The Vampire's nest.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Feywild campaign"
+              "title": "Outline of The Vampire's nest"
             }
           },
           {
-            "id": "820ba2ac2e2aed9d",
+            "id": "33bf9fb095bfd8e6",
             "type": "leaf",
             "state": {
               "type": "git-view",
@@ -258,91 +170,19 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "bases:Create new base": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
+      "bases:Create new base": false,
       "obsidian-git:Open Git source control": false
     }
   },
-<<<<<<< Updated upstream
-  "active": "bcd0f395f17a70c4",
+  "active": "3bca78930385c0c3",
   "lastOpenFiles": [
-    "General Notes/One-Shot Ideas.md",
-    "One-shots/The Vampire's nest.md",
-    "One-shots/DOOM.md",
-    "Cities/Veylen.md",
-    "Worlds/Avir/Social standards and structure.md",
-    "Worlds/Avir/Session Notes/Session 0.md",
-    "NPCS/Randomly Generated.md",
-    "One-shots/Bagman.md",
-    "One-shots/Abandoned Spaceship.md",
-    "One-shots/Dragon One-shot.md",
-    "One-shots/Weeping Angels.md",
-    "One-shots/Weeping Angels Reimagined.md",
-    "One-shots/Russian Sleep Experiment.md",
-    "General Notes/One-shot tips.md",
-    "General Notes/Useful Resources.md",
-    "General Notes/Creating Worlds.md",
-    "Worlds/Avir/Session Notes/Session 1.md",
-    "Imgs/Maps",
-    "Cities/Cynlow.md",
-    "Cities/Duraytre.md",
-    "Worlds/Avir/Gods and other powers.md",
-    "Organizations/Aperture.md",
-    "Worlds/Avir.md",
-    "Campaigns/Curse of Strahd.md",
-    "Nations/Zelos.md",
-    "NPCS/Villains/Armilus.md",
-    "Worlds/Avir/Astrology, stars, and planets.md",
-    "Worlds/Avir/Session Notes",
-    "Campaigns/The Despairing God",
-    "Campaigns/Tron Campaign",
-    "Worlds/Avir",
-=======
-  "active": "820ba2ac2e2aed9d",
-  "lastOpenFiles": [
-    "One-shots/Wendigo.md",
-    "One-shots/Weeping Angels Reimagined.md",
-    "One-shots/Weeping Angels.md",
-    "One-shots/The Silenced Citadel.md",
-    "One-shots/Abandoned Spaceship.md",
-    "One-shots/Dragon One-shot.md",
-    "Organizations/The Four Fingers.md",
-    "Worlds/Avir/Session Notes/Session 1.md",
-    "NPCS/Villains/Armilus.md",
-    "Worlds/Avir/Gods and other powers.md",
-    "Worlds/Avir/Culture.md",
-    "Worlds/Avir/Social standards and structure.md",
-    "Nations/Zelos.md",
-    "Magic Items/The Sword.md",
-    "Worlds/Avir/Session Notes/Session 0.md",
-    "NPCS/Villains/Renwyn.md",
-    "Cities/Veylen.md",
-    "NPCS/Villains/Megaira Bronwen.md",
-    "Organizations/Aperture.md",
-    "NPCS/Nulok.md",
-    "Campaigns/The Despairing God/The Despairing God.md",
-    "Worlds/Avir.md",
-    "Magic Items",
-    "Worlds/Avir/Session Notes.md",
-    "Worlds/Avir/Plants and animals.md",
-    "Worlds/Avir/Session Notes",
-    "Worlds/Avir/Astrology, stars, and planets.md",
-    "Worlds/Avir",
-    "NPCS/Randomly Generated.md",
-    "Campaigns/The Despairing God",
-    "Campaigns/Tron Campaign",
-    "Worlds/Qhith",
->>>>>>> Stashed changes
-    "PCs/Character Sheets/Vance.pdf",
-    "Imgs/Picere.png",
-    "PCs/Character Sheets",
-    "Imgs",
-    "Imgs/Vance.png",
-    "Campaigns/Here be Dragons"
+    "Imgs/Dungeon.png",
+    "Imgs/Monastery.png"
   ]
 }
