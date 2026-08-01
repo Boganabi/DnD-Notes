@@ -8,113 +8,63 @@
         "type": "tabs",
         "children": [
           {
-<<<<<<< Updated upstream
-            "id": "253f9e29f5cfc769",
-=======
-            "id": "362ee26878cca86d",
->>>>>>> Stashed changes
+            "id": "29ba6b28a22cd315",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-<<<<<<< Updated upstream
-                "file": "Worlds/Avir.md",
-=======
-                "file": "Worlds/Avir/Social standards and structure.md",
->>>>>>> Stashed changes
+                "file": "Campaigns/Waterdeep/Waterdeep General Notes.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-<<<<<<< Updated upstream
+              "title": "Waterdeep General Notes"
+            }
+          },
+          {
+            "id": "298c4e3f5f3640cd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Campaigns/Waterdeep/Characters/Player Notes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Player Notes"
+            }
+          },
+          {
+            "id": "b50ee7f9e4f6a8d2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Campaigns/Waterdeep/Session Notes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Session Notes"
+            }
+          },
+          {
+            "id": "838a78b67f37758a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Worlds/Avir.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
               "title": "Avir"
             }
-          },
-          {
-            "id": "574a63ab8b6edf19",
-=======
-              "title": "Social standards and structure"
-            }
-          },
-          {
-            "id": "c1dfebaf98f60968",
->>>>>>> Stashed changes
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Worlds/Avir/Session Notes/Session 0.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Session 0"
-            }
-          },
-          {
-<<<<<<< Updated upstream
-            "id": "3fb0462ba3ebfe39",
-=======
-            "id": "6c59bddbaef9e6c9",
->>>>>>> Stashed changes
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "NPCS/Villains/Armilus.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Armilus"
-            }
-          },
-          {
-<<<<<<< Updated upstream
-            "id": "05779871cfad2768",
-=======
-            "id": "d92fa2d539bb2117",
->>>>>>> Stashed changes
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-<<<<<<< Updated upstream
-                "file": "General Notes/One-Shot Ideas.md",
-=======
-                "file": "NPCS/Villains/Armilus.md",
->>>>>>> Stashed changes
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-<<<<<<< Updated upstream
-              "title": "One-Shot Ideas"
-            }
-          },
-          {
-            "id": "bcd0f395f17a70c4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "One-shots/The Vampire's nest.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "The Vampire's nest"
-            }
           }
         ],
-        "currentTab": 4
-=======
-              "title": "Armilus"
-            }
-          }
-        ],
-        "currentTab": 1
->>>>>>> Stashed changes
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -268,81 +218,45 @@
       "obsidian-git:Open Git source control": false
     }
   },
-<<<<<<< Updated upstream
-  "active": "bcd0f395f17a70c4",
+  "active": "b50ee7f9e4f6a8d2",
   "lastOpenFiles": [
-    "General Notes/One-Shot Ideas.md",
+    "Campaigns/Waterdeep/Characters/Player Notes.md",
+    "Campaigns/Waterdeep/Session Notes.md",
+    "Campaigns/Waterdeep/Characters/Nulu_166840555.pdf",
+    "Campaigns/Waterdeep/Waterdeep General Notes.md",
+    "Nations/Zelos.md",
+    "Campaigns/Waterdeep/City of Waterdeep.md",
+    "Campaigns/Waterdeep/Wards/Outside the City Proper.md",
+    "Worlds/Avir.md",
+    "Worlds/Avir/Social standards and structure.md",
+    "Nations/Locwyn.md",
+    "Campaigns/Waterdeep/Characters/Pasted image 20260719184044.png",
+    "Campaigns/Waterdeep/Wards/Dock Ward.md",
+    "Campaigns/Waterdeep/Wards/Southern Ward.md",
+    "Campaigns/Waterdeep/Wards/Trades Ward.md",
+    "Campaigns/Waterdeep/Wards/Castle Ward.md",
+    "Campaigns/Waterdeep/Wards/North Ward.md",
+    "Campaigns/Waterdeep/Wards/Sea Ward.md",
+    "Campaigns/Waterdeep/Wards/City of the Dead.md",
     "One-shots/The Vampire's nest.md",
-    "One-shots/DOOM.md",
+    "General Notes/One-Shot Ideas.md",
     "Cities/Veylen.md",
-    "Worlds/Avir/Social standards and structure.md",
     "Worlds/Avir/Session Notes/Session 0.md",
-    "NPCS/Randomly Generated.md",
-    "One-shots/Bagman.md",
-    "One-shots/Abandoned Spaceship.md",
-    "One-shots/Dragon One-shot.md",
-    "One-shots/Weeping Angels.md",
-    "One-shots/Weeping Angels Reimagined.md",
-    "One-shots/Russian Sleep Experiment.md",
-    "General Notes/One-shot tips.md",
-    "General Notes/Useful Resources.md",
-    "General Notes/Creating Worlds.md",
-    "Worlds/Avir/Session Notes/Session 1.md",
-    "Imgs/Maps",
-    "Cities/Cynlow.md",
-    "Cities/Duraytre.md",
-    "Worlds/Avir/Gods and other powers.md",
-    "Organizations/Aperture.md",
-    "Worlds/Avir.md",
+    "Campaigns/Waterdeep/Wards",
     "Campaigns/Curse of Strahd.md",
-    "Nations/Zelos.md",
-    "NPCS/Villains/Armilus.md",
-    "Worlds/Avir/Astrology, stars, and planets.md",
-    "Worlds/Avir/Session Notes",
-    "Campaigns/The Despairing God",
-    "Campaigns/Tron Campaign",
-    "Worlds/Avir",
-=======
-  "active": "820ba2ac2e2aed9d",
-  "lastOpenFiles": [
-    "One-shots/Wendigo.md",
-    "One-shots/Weeping Angels Reimagined.md",
-    "One-shots/Weeping Angels.md",
-    "One-shots/The Silenced Citadel.md",
-    "One-shots/Abandoned Spaceship.md",
-    "One-shots/Dragon One-shot.md",
-    "Organizations/The Four Fingers.md",
-    "Worlds/Avir/Session Notes/Session 1.md",
-    "NPCS/Villains/Armilus.md",
-    "Worlds/Avir/Gods and other powers.md",
-    "Worlds/Avir/Culture.md",
-    "Worlds/Avir/Social standards and structure.md",
-    "Nations/Zelos.md",
+    "Campaigns/Waterdeep",
     "Magic Items/The Sword.md",
-    "Worlds/Avir/Session Notes/Session 0.md",
+    "Organizations/The Four Fingers.md",
     "NPCS/Villains/Renwyn.md",
-    "Cities/Veylen.md",
-    "NPCS/Villains/Megaira Bronwen.md",
-    "Organizations/Aperture.md",
-    "NPCS/Nulok.md",
-    "Campaigns/The Despairing God/The Despairing God.md",
-    "Worlds/Avir.md",
     "Magic Items",
-    "Worlds/Avir/Session Notes.md",
-    "Worlds/Avir/Plants and animals.md",
+    "One-shots/DOOM.md",
+    "Imgs/Maps",
     "Worlds/Avir/Session Notes",
-    "Worlds/Avir/Astrology, stars, and planets.md",
-    "Worlds/Avir",
-    "NPCS/Randomly Generated.md",
     "Campaigns/The Despairing God",
     "Campaigns/Tron Campaign",
-    "Worlds/Qhith",
->>>>>>> Stashed changes
+    "Worlds/Avir",
     "PCs/Character Sheets/Vance.pdf",
     "Imgs/Picere.png",
-    "PCs/Character Sheets",
-    "Imgs",
-    "Imgs/Vance.png",
-    "Campaigns/Here be Dragons"
+    "Imgs/Vance.png"
   ]
 }
