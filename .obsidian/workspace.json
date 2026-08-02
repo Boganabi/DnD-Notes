@@ -1,32 +1,23 @@
 {
   "main": {
-    "id": "eb670ccfcdb3f249",
+    "id": "a85f247e3b3dde67",
     "type": "split",
     "children": [
       {
-        "id": "98c4bda01d44a77e",
+        "id": "3a0247df5a9cf5ba",
         "type": "tabs",
         "children": [
           {
-<<<<<<< HEAD
             "id": "29ba6b28a22cd315",
-=======
-            "id": "3ed8e46d998f4988",
->>>>>>> origin/master
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-<<<<<<< HEAD
                 "file": "Campaigns/Waterdeep/Waterdeep General Notes.md",
-=======
-                "file": "One-shots/The Vampire's nest.md",
->>>>>>> origin/master
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-<<<<<<< HEAD
               "title": "Waterdeep General Notes"
             }
           },
@@ -74,26 +65,20 @@
           }
         ],
         "currentTab": 2
-=======
-              "title": "The Vampire's nest"
-            }
-          }
-        ]
->>>>>>> origin/master
       }
     ],
     "direction": "vertical"
   },
   "left": {
-    "id": "e528108742bcef6a",
+    "id": "96f30940dc8dfa67",
     "type": "split",
     "children": [
       {
-        "id": "509f7c08dbd93822",
+        "id": "a8dd352396d5ae91",
         "type": "tabs",
         "children": [
           {
-            "id": "3bca78930385c0c3",
+            "id": "dfc2692ce1837e40",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -106,7 +91,7 @@
             }
           },
           {
-            "id": "f486c26a6ce0e71b",
+            "id": "6ecbf2efb446dbde",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -123,7 +108,7 @@
             }
           },
           {
-            "id": "fdb83defb47d4e72",
+            "id": "8799d102bb3685d5",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -139,20 +124,20 @@
     "width": 300
   },
   "right": {
-    "id": "1f1f215e9889469a",
+    "id": "5c31daa139431743",
     "type": "split",
     "children": [
       {
-        "id": "50fca426705557ca",
+        "id": "0127f78ab80206b6",
         "type": "tabs",
         "children": [
           {
-            "id": "8ff3634b46bd0f5f",
+            "id": "c09b8347b3464248",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "One-shots/The Vampire's nest.md",
+                "file": "Campaigns/Feywild campaign.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -162,55 +147,50 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for The Vampire's nest"
+              "title": "Backlinks for Feywild campaign"
             }
           },
           {
-            "id": "d17c78d5b1e49a92",
+            "id": "1f151af80d2f5728",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "One-shots/The Vampire's nest.md",
+                "file": "Campaigns/Feywild campaign.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from The Vampire's nest"
+              "title": "Outgoing links from Feywild campaign"
             }
           },
           {
-            "id": "b4ea0d8df41f1532",
+            "id": "a038292f23596f25",
             "type": "leaf",
             "state": {
               "type": "tag",
               "state": {
                 "sortOrder": "frequency",
-                "useHierarchy": true,
-                "showSearch": false,
-                "searchQuery": ""
+                "useHierarchy": true
               },
               "icon": "lucide-tags",
               "title": "Tags"
             }
           },
           {
-            "id": "3e7ddffc8beb4534",
+            "id": "465281773ab244c5",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "One-shots/The Vampire's nest.md",
-                "followCursor": false,
-                "showSearch": false,
-                "searchQuery": ""
+                "file": "Campaigns/Feywild campaign.md"
               },
               "icon": "lucide-list",
-              "title": "Outline of The Vampire's nest"
+              "title": "Outline of Feywild campaign"
             }
           },
           {
-            "id": "33bf9fb095bfd8e6",
+            "id": "820ba2ac2e2aed9d",
             "type": "leaf",
             "state": {
               "type": "git-view",
@@ -228,21 +208,23 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "bases:Create new base": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false,
       "obsidian-git:Open Git source control": false
     }
   },
-<<<<<<< HEAD
   "active": "b50ee7f9e4f6a8d2",
   "lastOpenFiles": [
-    "Campaigns/Waterdeep/Characters/Player Notes.md",
+    "conflict-files-obsidian-git.md",
     "Campaigns/Waterdeep/Session Notes.md",
+    "Imgs/Monastery.png",
+    "Imgs/Dungeon.png",
+    "Campaigns/Waterdeep/Characters/Player Notes.md",
     "Campaigns/Waterdeep/Characters/Nulu_166840555.pdf",
     "Campaigns/Waterdeep/Waterdeep General Notes.md",
     "Nations/Zelos.md",
@@ -279,11 +261,5 @@
     "PCs/Character Sheets/Vance.pdf",
     "Imgs/Picere.png",
     "Imgs/Vance.png"
-=======
-  "active": "3bca78930385c0c3",
-  "lastOpenFiles": [
-    "Imgs/Dungeon.png",
-    "Imgs/Monastery.png"
->>>>>>> origin/master
   ]
 }

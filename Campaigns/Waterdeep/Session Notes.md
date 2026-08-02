@@ -1,6 +1,6 @@
 
 ## Intro Monologue
-- We begin on a cold winters day in Waterdeep, snow lightly frosting the streets and coating the surrounding roofs. In the southern part of Castle Ward, tucked under the afternoon shadow of Mount Waterdeep, is a warm oasis standing against the cold named the Yawning Portal. Inside, the tavern bustles with activity: dishware clinks with the toasts people are making, workers are taking orders, gamblers yelling in both celebration and disappointment, and drunken adventurers singing bawdy songs. Under the watchful eye of the burly barkeep named Durnan sits a darkened channel leading to the Undermountain in the middle of the bustling chamber. Taking shelter from the bitter cold, we see a half dozen adventurers of special note: a human named Xano, a gnome named Datu, an orc named Drascovar, a strig named Lightwing, and a medium named Dawn. 
+- We begin on a cold winters day in Waterdeep, snow lightly frosting the streets and coating the surrounding roofs. Ice gathers in the harbor, indicating the danger of leaving the city's walls. In the southern part of Castle Ward, tucked under the afternoon shadow of Mount Waterdeep, is a warm oasis standing against the cold named the Yawning Portal. Inside, the tavern bustles with activity: dishware clinks with the toasts people are making, workers are taking orders, gamblers yelling in both celebration and disappointment, and drunken adventurers singing bawdy songs. Under the watchful eye of the burly barkeep named Durnan sits a darkened channel leading to the Undermountain in the middle of the bustling chamber. Taking shelter from the bitter cold, we see a half dozen adventurers of special note: a human named Xano, a gnome named Datu, an orc named Drascovar, a strig named Lightwing, and a medium named Dawn. 
 - After introductions, continue with second paragraph of intro box in book
 
 ### Session 1
@@ -24,8 +24,32 @@
 			- "A bard in blue and red clothing pushes his way through the tide of patrons, holding a book and quill at the ready. He approaches you, saying 'Well done! Well done, brave adventurers! I havent seen a troll that warty since my days in Icespire Peak! Say, I could use your expertise on a matter of my own. Shall I lead you to a table to discuss?'"
 	- Searching for Floon
 		- On the way to the Skewered Dragon
+			- Replace City Watch person with Von Claudio, who recognizes Lightwing:
+				- "Lightwing! What are you doing here? It isn't safe-"
+					- It looks like he was about to say something, but then realized others could hear (Insight 8)
+				- He pulls Lightwing to the side and says:
+					- "It isn't safe here. Something is happening, I think a faction is making a move, but my boss thinks it's unrelated. It'll be dangerous here for a while, so whatever business you have, you better make it quick."
 		- In the Dock Ward
 		- Old Xoblob Shop
-		- 
+			- Trinkets table https://dnd5e.wikidot.com/trinkets
+			- He likes purple things
+		- The Skewered Dragon
+			- I think it would be funny if the patrons the party ask are the stereotype of big and small guy
+			- They remember:
+				- Volo and Floon drinking together two nights ago
+				- Floon sticking around after Volo left
+				- Renear Neverember meeting Floon after
+					- Commenting on Renear's noble lineage
+					- Son of previous Open Lord, Dagult Neverember
+				- Playing Three Dragon Ante together, and leaving around midnight
+				- Five men followed them out
+				- No one knows what happened to them after that
+				- The men who followed them haven't returned, but are known to be seen around a warehouse on Candle Lane frequently
+					- "Look for the snake symbol on the door"
+		- Candle Lane
+			- After reading the box and the characters approach:
+				- "It's easy to quickly determine that the reason this light is still intact is due to its magical nature. Those more attuned to magic know that the flame is created with a continue flame spell. In this sanctuary from the surrounding gloom, you turn to see, barely illuminated by the magical light, a door to a warehouse. Directly above the handle, a black winged snake is painted, poised as if to strike unwelcome visitors."
+				- For those who want to make the DC 10 Intelligence check to determine its meaning:
+					- "You recall a rather brutal crime claimed by the Zhentarim, known by many as the Black Network: The public killing of a City Watch member named Rulukher. He once was a notable and high-ranking leader in the City Watch, and was getting very close to arresting the leaders of the Black Network. In order to get the City Watch off the Zhentarim's back, they killed him in the middle of the night in the center of the Market. Once the shopkeepers started to arrive for the day, they became witness to the brutal scene: he had been strung up by his wrists, had his eyes gouged out, and was beaten until he was nearly unrecognizable. The most notable thing was a symbol burned into the skin: a char black snake twisting up his arm, not too dissimilar from the one before you, and a symbol of the Zhentarim. The brutal crime sent a message to the public: don't come looking for us. No one in the Watch has opened a major investigation into the Zhentarim since then, and yet here you stand, ready to open this Pandora's Box of possibilities. A shiver runs down your spine, is it the thought of that fateful day, or simply the cold?"
 - Post session notes
 	- 
