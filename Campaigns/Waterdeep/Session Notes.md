@@ -22,6 +22,11 @@
 	- Meeting Volo
 		- Before reading the box for Volo:
 			- "A bard in blue and red clothing pushes his way through the tide of patrons, holding a book and quill at the ready. He approaches you, saying 'Well done! Well done, brave adventurers! I havent seen a troll that warty since my days in Icespire Peak! Say, I could use your expertise on a matter of my own. Shall I lead you to a table to discuss?'"
+		- After reading:
+			- "You see, I was in the midst of a rather unwelcome bout of writer's block, and I requested to meet my dear Floon at the Skewered Dragon two nights ago. We enjoyed drinks and gamed for approximately two hours, after which I bid him a good evening and excused myself for the night."
+			- What Volo knows:
+				- Floon is a handsome human male, likely dressed in princely garb as that was the last Volo saw him dressed in
+				- Early thirties, with wavy red-blond hair
 	- Searching for Floon
 		- On the way to the Skewered Dragon
 			- Replace City Watch person with Von Claudio, who recognizes Lightwing:
